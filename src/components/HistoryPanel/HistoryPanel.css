@@ -1,0 +1,93 @@
+.history-panel {
+  position: absolute;
+  top: 48px;
+  right: 250px;
+  width: 250px;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  max-height: 400px;
+  display: flex;
+  flex-direction: column;
+  z-index: 200;
+  display: none; /* Hidden by default, can be toggled */
+}
+
+.history-panel.visible {
+  display: flex;
+}
+
+.history-header {
+  padding: 10px;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.history-count {
+  color: #666;
+  font-size: 11px;
+}
+
+.history-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px;
+}
+
+.history-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-bottom: 4px;
+}
+
+.history-item:hover {
+  background: #f5f5f5;
+}
+
+.history-item.current {
+  background: #e3f2fd;
+  font-weight: 600;
+}
+
+.history-item.past {
+  opacity: 0.7;
+}
+
+.history-indicator {
+  font-size: 12px;
+  color: #1976d2;
+  width: 16px;
+  text-align: center;
+}
+
+.history-info {
+  flex: 1;
+}
+
+.history-step {
+  font-size: 12px;
+  font-weight: 600;
+  color: #333;
+}
+
+.history-details {
+  font-size: 10px;
+  color: #666;
+  margin-top: 2px;
+}
+
+
+
+
+
+
